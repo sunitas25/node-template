@@ -2,7 +2,7 @@ name: Lint and Test Workflow
 on:
   pull_request:
     branches: [ "main" ]
-job:s:
+jobs:
   lint-and-test:
     runs-on: ubuntu-latest
     strategy:
