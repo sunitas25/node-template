@@ -10,7 +10,7 @@ job:s:
         node-version: [22]
     steps:
       - uses: actions/checkout@v3
-      - name: Use Node.js {{ matrix.node-version }}
+      - name: Use Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v3
         with:
           node-version: ${{ matrix.node-version }}
@@ -19,4 +19,4 @@ job:s:
       - name: Run ESLint
         run: npm run lint
       - name: Run Jest tests
-        run: npm test
+        run: npm run test
